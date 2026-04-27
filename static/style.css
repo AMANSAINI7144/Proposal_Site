@@ -1,0 +1,141 @@
+body{
+background: linear-gradient(to right,#ff9a9e,#fad0c4);
+font-family: Arial, sans-serif;
+text-align: center;
+padding-top: 100px;
+margin: 0;
+min-height: 100vh;
+overflow-x: hidden;
+}
+
+/* Main Card Box */
+.box{
+background: white;
+width: 500px;
+max-width: 90%;
+margin: auto;
+padding: 40px;
+border-radius: 25px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+animation: fadeIn 1s ease;
+}
+
+/* Heading */
+h1{
+font-size: 48px;
+margin-bottom: 10px;
+color: #111;
+}
+
+h2{
+font-size: 34px;
+margin-bottom: 25px;
+color: #111;
+}
+
+p{
+font-size: 20px;
+color: #333;
+margin-top: 15px;
+}
+
+/* Buttons */
+button{
+padding: 15px 35px;
+margin: 10px;
+font-size: 22px;
+border: none;
+border-radius: 14px;
+cursor: pointer;
+background: #f2f2f2;
+transition: all 0.3s ease;
+}
+
+button:hover{
+transform: scale(1.1);
+background: #ffe3ec;
+box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Cry Popup Emoji */
+#cryPopup{
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%) scale(0);
+font-size: 180px;
+opacity: 0;
+z-index: 9999;
+pointer-events: none;
+transition: all 0.5s ease;
+}
+
+#cryPopup.show{
+transform: translate(-50%, -50%) scale(1.3);
+opacity: 1;
+}
+
+/* Radhe Radhe Heading */
+.radhe{
+font-size: 55px;
+color: #d63384;
+animation: glow 1.5s infinite alternate;
+margin-bottom: 20px;
+}
+
+/* Glow Animation */
+@keyframes glow{
+from{
+text-shadow: 0 0 10px #ff99c8;
+}
+to{
+text-shadow: 0 0 25px #ff006e;
+}
+}
+
+/* Fade In Card */
+@keyframes fadeIn{
+from{
+opacity: 0;
+transform: translateY(30px);
+}
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px){
+
+body{
+padding-top: 60px;
+}
+
+.box{
+width: 92%;
+padding: 25px;
+}
+
+h1{
+font-size: 36px;
+}
+
+h2{
+font-size: 26px;
+}
+
+button{
+font-size: 18px;
+padding: 12px 24px;
+}
+
+#cryPopup{
+font-size: 120px;
+}
+
+.radhe{
+font-size: 40px;
+}
+
+}
